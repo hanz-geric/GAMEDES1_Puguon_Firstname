@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dm7o0ld276cff"]
+
+[ext_resource type="Script" uid="uid://b563hwojcv6vk" path="res://score_label.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bphb4wbmsvnfm" path="res://icon.svg" id="2_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=1700676880]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=596782563]
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=625041046]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1193467765]
+offset_left = -2.0
+offset_top = -151.0
+offset_right = 38.0
+offset_bottom = -128.0
+scale = Vector2(10.168144, 14.518548)
+script = ExtResource("1_0xm2m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=568557614]
+texture = ExtResource("2_h2yge")
